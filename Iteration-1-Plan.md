@@ -12,17 +12,17 @@ A working web application able to display polls which users can vote. The polls 
 ## Tasks
 1. Create task board on Github for this iteration.
 2. Create the base application with ```Question``` and ```Choices``` classes. (Tutorial part 2)
-3. Design the UI
-    3.1 Create the home page which contains all the poll questions and links to vote.
-    3.2 Question detail page which displays the question and its choices.
-    3.3 Results page containing the vote count for a specific question with links.
+3. Design the UI <br>
+    3.1 Create the home page which contains all the poll questions and links to vote. <br>
+    3.2 Question detail page which displays the question and its choices. <br>
+    3.3 Results page containing the vote count for a specific question with links. <br>
 4. Implement home page and question detail page. (Tutorial part 3)
 5. Implement a web form for question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
-6. Write Unit Tests (Tutorial part 5)
-    6.1 test that question is not displayed before ```pub_date```
-    6.2 test that question is displayed after ```pub_date```
-    6.3 test that votes are counted correctly
-    6.4 test that index page is shown correctly even with no questions
+6. Write Unit Tests (Tutorial part 5) <br>
+    6.1 test that question is not displayed before ```pub_date``` <br>
+    6.2 test that question is displayed after ```pub_date``` <br>
+    6.3 test that votes are counted correctly <br>
+    6.4 test that index page is shown correctly even with no questions <br>
 7. Add styling using CSS (Tutorial part 6)
 8. Add at least 2 questions to the application *no stupid trivial questions
 
