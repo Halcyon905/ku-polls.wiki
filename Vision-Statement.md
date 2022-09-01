@@ -11,3 +11,10 @@ For example, Google Forms is clumsy and has no automatic way to set a start and 
 
 For KU faculty members and students that want to use surveys, KU-polls is a web application that issues polls in Kasetsart University which visitors
 can see the different polls and its results. These polls have set polling periods in which voters can change their answer as much as they like, unlike other alternatives that have certain limitations. 
+
+## Main Features
+* Visitors can see currently ongoing polls, past polls they were apart of, and its respective results.
+* Visitors can adjust their answer in the polling period.
+* Polls can be set as either anonymous to block the results or open to let the voters see results real time.
+* Polls cannot be viewed before its polling period.
+* Visitors who wish to vote or create a poll have to login.
