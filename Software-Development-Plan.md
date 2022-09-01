@@ -21,3 +21,37 @@
 |           | A user can change his previous vote while a poll is open.                                                      |
 |           | Provide instructions for installing and running application.                                                   |
 |           | Provide sample data for polls, and instructions how to import it.                                              |
+
+## Milestones
+| Iteration | Milestone |
+|-----------|-----------|
+|         1 | Application display list of polls and allows voting in each of them. |
+|           | The polls have set start dates and amount of votes can be viewed.    |
+|         2 | The polls have end dates after which voting is not allowed.          |
+|           | The application has a working back button which brings user to poll list page. |
+|           | Has automated unit tests which cover most of the program. |
+|         3 | Application has authentication system. Users must login before voting. |
+|           | User can change his/her only vote while within polling period. |
+
+## Software Process
+
+* Iterative and Incremental Development with 1 week iterations
+* Iteration plan with goal, milestones, and tasks updated before start of each iteration
+* Project board and Issue Tracker are kept up-to-date and show actual status
+* Github Flow to manage development using branches
+* Unit testing and code review of all code
+* Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.
+
+## Technology and Tools
+
+Python - programming language for server-side web application.
+Django web framework used for the application.
+Python extensions as needed, such as python-decouple to externalize configuration.
+Github as source code repository, issue tracking, and automatic testing.
+Github Wiki for project documents.
+Github Project for backlog, tasks, and work management.
+Pydev IDE (Eclipse) for coding.
+
+## Open Issues
+
+In my opinion, even if it is an individual project, we should still make a pull-request when merging into the main branch in order to keep track of work history.
