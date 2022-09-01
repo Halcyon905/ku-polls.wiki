@@ -50,7 +50,7 @@ Python extensions as needed, such as python-decouple to externalize configuratio
 Github as source code repository, issue tracking, and automatic testing. <br>
 Github Wiki for project documents. <br>
 Github Project for backlog, tasks, and work management. <br>
-Pydev IDE (Eclipse) for coding. <br>
+PyCharm IDE for coding. <br>
 
 ## Open Issues
 
