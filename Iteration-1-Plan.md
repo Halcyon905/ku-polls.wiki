@@ -11,7 +11,7 @@ A working web application able to display polls which users can vote. The polls 
 
 ## Tasks
 1. Create task board on Github for this iteration.
-2. Create the base application with ```Question``` and ```Choices``` classes. (Tutorial part 2)
+2. Create the base application with ```Question``` and ```Choice``` classes. (Tutorial part 2)
 3. Design the UI <br>
     3.1 Create the home page which contains all the poll questions and links to vote. <br>
     3.2 Question detail page which displays the question and its choices. <br>
