@@ -44,13 +44,13 @@
 
 ## Technology and Tools
 
-Python - programming language for server-side web application.
-Django web framework used for the application.
-Python extensions as needed, such as python-decouple to externalize configuration.
-Github as source code repository, issue tracking, and automatic testing.
-Github Wiki for project documents.
-Github Project for backlog, tasks, and work management.
-Pydev IDE (Eclipse) for coding.
+Python - programming language for server-side web application. <br>
+Django web framework used for the application. <br>
+Python extensions as needed, such as python-decouple to externalize configuration. <br>
+Github as source code repository, issue tracking, and automatic testing. <br>
+Github Wiki for project documents. <br>
+Github Project for backlog, tasks, and work management. <br>
+Pydev IDE (Eclipse) for coding. <br>
 
 ## Open Issues
 
