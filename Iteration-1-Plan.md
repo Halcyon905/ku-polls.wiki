@@ -35,3 +35,11 @@ A working web application able to display polls which users can vote. The polls 
 6. Application has some CSS styling and text is easy to read.
 7. Application has at least 2 interesting questions.
 8. All code first committed to Github on iteration1 branch and then merged into master.
+
+## Retrospective
+### What went right?
+By following the tutorial, this iteration went by pretty smoothly.
+### What went wrong?
+There were no major setbacks but there were some problems when implementing the CSS because I did my directories incorrectly.
+### What I learned?
+I understand what each individual command does, but the tutorial doesn't explain in depth about what is happening in the backend. So, in terms of learning about web application, I really didn't learn much.
