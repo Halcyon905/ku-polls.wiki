@@ -18,7 +18,11 @@ The KU polls has more functionality and quality of life features such as the hom
   2.2 add ```can_vote``` method <br>
   2.3 add ```is_published``` method <br>
 3. Add unit tests to test new features.
-4. Add code coverage.
+4. Implement new features <br>
+  4.1 error messages when accessing unpublished questions and questions not in voting period. <br>
+  4.2 back to polls list button <br>
+  4.3 redirecting detail and results pages by checking ```can_vote``` and ```is_published``` <br>
+  4.4 http://localhost:port/ redirects to polls/
 5. Change layout of the current template so it looks more beautiful.
 
 ## Evaluation
