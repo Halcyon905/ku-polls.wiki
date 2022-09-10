@@ -26,7 +26,6 @@ The KU polls has more functionality and quality of life features such as the hom
 2. Home button correctly returns user to the polls list page.
 3. Sensitive settings are externalized.
 4. User interface is easier to use and its layout is nice.
-5. Code coverage is at least 90 percent.
 
 ## Retrospective
 
