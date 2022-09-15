@@ -33,4 +33,12 @@ The KU polls has more functionality and quality of life features such as the hom
 
 ## Retrospective
 
-To be added.
+What went right? <br>
+The program has more or less the correct features and is merged successfully into main branch. <br>
+
+What went wrong? <br>
+While writing the code, I had to take some time in reading the documents about django syntax and functionalities. This made the coding process
+take longer than expected. I also had to merge the branch multiple times because I kept forgetting implementing some features.
+
+What I learned? <br>
+Don't rush to merge the branch. Check everything carefully before merging.
