@@ -11,6 +11,7 @@ The application only allows authenticated users to vote once per question and un
 
 ## Tasks
 1. Add user authentication. <br>
+  1.1 Add link to login and logout in index page. <br>
 2. Create new model called Vote. <br>
   2.1 The Vote model has 2 ForeignKeys pointing to Choice and User.
 3. Adjust Choice model. <br>
@@ -21,7 +22,6 @@ The application only allows authenticated users to vote once per question and un
   4.2 Anyone can see the polls list. <br>
   4.3 Limit users to vote only once per question. <br>
   4.4 Users can change their vote while in voting period. <br>
-  4.5 Add link to login and logout in index page. <br>
 5. Write unittests for new features.
 
 ## Evaluation
