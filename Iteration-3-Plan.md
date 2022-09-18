@@ -15,7 +15,7 @@ The application only allows authenticated users to vote once per question and un
 2. Adjust Choice model. <br>
   2.1 Choice model counts votes through Vote database. <br>
   2.2 vote view adds Vote instead of adding directly in the choice's attributes. <br>
-3. Add login and logout.
+3. Add login and logout. <br>
   3.1 Only allow logged in users can vote. <br>
   3.2 Anyone can see the polls list. <br>
   3.3 Limit users to vote only once per question. <br>
