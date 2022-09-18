@@ -12,17 +12,16 @@ The application only allows authenticated users to vote once per question and un
 ## Tasks
 1. Add user authentication. <br>
   1.1 Add link to login and logout in index page. <br>
+  1.2 Show who is logged in. <br>
+  1.3 Allow anyone to see polls list and results. <br>
+  1.4 Allow only logged in users to vote. <br>
 2. Create new model called Vote. <br>
-  2.1 The Vote model has 2 ForeignKeys pointing to Choice and User.
+  2.1 The Vote model has 2 ForeignKeys pointing to Choice and User. <br>
+  2.2 ```question``` property returns the question that the selected choice belongs to. <br>
 3. Adjust Choice model. <br>
   3.1 Choice model counts votes through Vote database. <br>
   3.2 vote view adds Vote instead of adding directly in the choice's attributes. <br>
-4. Add login and logout. <br>
-  4.1 Only allow logged in users to vote. <br>
-  4.2 Anyone can see the polls list. <br>
-  4.3 Limit users to vote only once per question. <br>
-  4.4 Users can change their vote while in voting period. <br>
-5. Write unittests for new features.
+4. Write unittests for new features.
 
 ## Evaluation
 The application has login and logout capabilities. Anyone can see the questions and only logged in users can vote. Users can see their previous vote and change it within the voting period.
