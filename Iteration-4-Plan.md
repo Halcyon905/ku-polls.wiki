@@ -7,7 +7,7 @@ An application that can be installed and run by other people.
 ## Tasks
 1. Create data fixtures for the users and polls data
 2. Remove the database from git
-3. Run your app in a virtual environment.
+3. Implement virtual environment.
 4. Write instructions for installing app from Github including: <br>
   4.1 install the code from Github <br>
   4.2 create a virtual environment and install dependencies in it <br>
