@@ -28,8 +28,8 @@ The application has login and logout capabilities. Anyone can see the questions 
 
 ## Retrospective
 ### What went right?
-tba
+The work progressed relatively smoothly and there was nothing major preventing me from doing work.
 ### What went wrong?
-tba
+I got a bit stuck on how to show the user's previous selection.
 ### What I learned?
-tba
+I learned how to use django a bit better and how html works.
