@@ -23,8 +23,8 @@ Other people can install and run the application on another device.
 
 ## Retrospective
 ### What went right?
-tba
+The tasks were quite straight forward and there were no problems during work.
 ### What went wrong?
-tba
+NA
 ### What I learned?
-tba
+I learned the purpose of using virtual environments and how to use them.
